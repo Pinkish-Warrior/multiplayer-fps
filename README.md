@@ -11,8 +11,19 @@ A multiplayer first person maze shooter built in Rust, in the spirit of the clas
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
 </p>
 
+## 👥 Team & my contribution
+
+Maze Runner FPS was a two-person 01Founders project. **Ibraheem Youssef** ([@IbsYoussef](https://github.com/IbsYoussef)) led it and owned the server: the UDP listener, game tick, player registry and state broadcast.
+
+I ([@Pinkish-Warrior](https://github.com/Pinkish-Warrior)) worked mainly on the front end, the `client/` crate: the first-person renderer (it began as a raycaster and was later moved to Macroquad's 3D drawing), window and input, the HUD (mini-map and FPS counter), and the client side of the networking. We agreed the shared packet protocol and map format (`shared/`) together before either of us started on our own part. I also wrote the security audit, the game spec and the delivery schedule.
+
+Ibraheem made most of the commits, including for work we did together, so the commit history undercounts my part.
+
+---
+
 ## 📋 Table of Contents
 
+- [👥 Team & my contribution](#-team--my-contribution)
 - [📦 Requirements](#-requirements)
 - [🚀 Quick Start](#-quick-start)
 - [⚙️ Detailed Setup](#️-detailed-setup)
@@ -24,7 +35,7 @@ A multiplayer first person maze shooter built in Rust, in the spirit of the clas
 - [🗂️ Project Structure](#️-project-structure)
 - [🎓 Audit Compliance](#-audit-compliance)
 - [⭐ Bonus Features](#-bonus-features)
-- [👤 Author](#-author)
+- [👤 Authors](#-authors)
 - [📄 License](#-license)
 
 ---
@@ -215,9 +226,10 @@ Beyond the core brief, this project also includes:
 
 ---
 
-## 👤 Author
+## 👤 Authors
 
-**Ibraheem Youssef** ([@IbsYoussef](https://github.com/IbsYoussef))
+- **Ibraheem Youssef** ([@IbsYoussef](https://github.com/IbsYoussef)): project lead, server
+- **Tania Machado Santana** ([@Pinkish-Warrior](https://github.com/Pinkish-Warrior)): client, security audit and docs
 
 ---
 
